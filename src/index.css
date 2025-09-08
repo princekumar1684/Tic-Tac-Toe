@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.Title span {
+  color: #26ffcb;
+  margin-left: 1vw;
+}
+
+.Title img {
+  width: 5vh;
+  height: 5vh;
+  display: inline-block;   
+  /* vertical-align: middle;   */
+  margin: 0 0.5vw;       
+}
